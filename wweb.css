@@ -1,0 +1,324 @@
+/*----framework----*/
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FCFAEC;
+    font-family:'Ubuntu',sana-serif;
+    color: #414141;
+}
+header{
+    padding-bottom:0%;
+}
+h2{
+    font-size: 2.3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+p{
+    max-width: 610px;
+    padding-bottom: 1em;
+    font-size: 1.2rem;
+    text-align-last:left ;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+ul li{
+    list-style-type: none;
+}
+input, textarea{
+    outline: none;
+    border: none;
+}
+.container{
+    max-width: 1000px;
+    margin: 0 auto ;
+    position: relative;
+}
+.btn-out{
+    margin-top: 1.5em;
+    border: 2px solid #414141;
+    margin-right: auto;
+    color: #414141;
+    padding: 10px 15px;
+    text-transform: uppercase;
+}
+.btn-out:hover{
+    background-color:#414141 ;
+    color:#FCFAEC ;
+    transition: .25s ease-in;
+}
+.purpel{
+    color: #876941;
+}
+/*----framework----*/
+
+/*----header----*/
+nav .container{
+    display: flex;
+    justify-content: space-between;
+}
+.brand h1{
+display: flex;
+align-items: center;
+text-align: center;
+}
+h1 img {
+    height: 80PX;
+}
+.text-brand{
+    padding-left: 1em;
+}
+.brand h1 a .sub{
+    display: block;
+    font-size: 1rem;
+}
+#menu {
+    min-width: 400px;
+}
+#menu ul {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#menu ul li{
+    text-transform: uppercase ;
+    font-weight: bold;
+}
+#menu ul li a:hover{
+    color: #6d6b6b;
+}
+#menu ul li:last-child a{
+border: 3px solid  #414141;
+padding: 10px 15Px;
+
+}
+/*----section hero----*/
+#hero{
+    position: relative;
+}
+#hero #imghero{
+    padding-top: 6em;
+    position: absolute;
+    left: 60%;
+    height: 350px;
+
+}
+#hero article{
+    transform: translateY(60%);
+    line-height: 1.5;
+}
+
+#hero article .btn{
+    text-transform: uppercase;
+    background-color: #414141;
+    color: #FCFAEC;
+    padding: 10px 15px;
+
+}
+/*aboutus section*/
+#aboutus{
+    padding: 40% 0 ;
+}
+#aboutus .container{
+    display: flex;
+    line-height: 1.25;
+    justify-content: space-between;
+    
+}
+#aboutus .container img{
+    transform: scale(1.5); /* pour agrandir scal */
+}
+#textaboutus{
+    padding-top: 1em;
+   
+}
+/*our cats*/
+#ourcats{
+    background-color:  #414141;
+    color: #FCFAEC;
+    line-height: 1.5;
+    text-align: center;
+    padding: 3em 0;
+}
+#ourcats .grid{
+    display: grid;
+    grid-template-rows: 300px 300px 300px 300px ; /*repeat(4,300)*/
+    grid-template-columns: 300px 300px 300px  ;
+    grid-gap: 10px;
+
+}
+#ourcats .grid img{
+width: 100%;
+height: 100%;
+}
+/*last section*/
+#somesec{
+    padding: 20% 0;
+}
+#somesec .container{
+    display: flex;
+    
+}
+#somesec .container img{
+    transform: scale(2);
+}
+/*contact us*/
+#contactus{
+    background: url("face.jpg") no-repeat center/cover ;
+    height: 600px;
+}
+.overlay{
+    background-color: rgba(248, 244, 244, 0.623);
+    height: 600px;
+    min-height: 100%;
+    width: 100%;
+    position: absolute;  
+}
+#contactus .container .form-control{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.form-control h2{
+    height:50px ;
+    padding-bottom: 2em ;
+    text-align: right;
+}
+#contactus .container .form-control form{
+    background-color: #efe6e6e6;
+    width: 400px;
+    height: 450px;
+    padding: 5% 0;
+    position: relative;
+    left: 70%;
+}
+#contactus .container .form-control form >* {
+    display: block; /* traj3 les elemnt taht baadahom taa form */
+    width: 80%;
+    margin: 10px auto;
+}
+#contactus .container .form-control form input {
+    height: 50px;
+    margin: 1em auto;
+    padding-left: 10px;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+#contactus .container .form-control form textarea{
+    height: 150px;
+    padding-left: 10px;
+    font-size: 1.5rem;
+    font-weight: lighter;
+    resize: none;
+    font-family: sans-serif;
+}
+#contactus .container .form-control form input[type="submit"]{
+    background-color: #414141;
+    color: #FCFAEC;
+    text-transform: uppercase;
+}
+/*----newslatter----*/
+#newslatter{
+    background-color: #6d6b6b;
+    padding: 4em 1em;
+}
+#newslatter .container form{
+    min-width: 100%;
+    padding-top: 2em;
+}
+#newslatter .container input{
+    height: 70px;
+    padding-left: 10px;
+    font-size: 1.5rem;
+}
+#newslatter .container form{
+    display: flex;
+}
+#newslatter .container form input[type="text"]{
+    width: 60%;
+}
+#newslatter .container form input[type="submit"]{
+    width: 40%;
+    background-color: #876941;
+    color: #FCFAEC;
+    font-weight: lighter;
+    text-transform: uppercase;
+}
+/*----info section----*/
+#info{
+    padding: 4em 0em;
+
+}
+#info .brand{
+    align-self: center;
+}
+#info .container,.info-brand ul{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.info-brand ul li i {
+    padding-right: .5em;
+    font-size: 2.5rem;
+}
+.info-brand ul li span{
+    font-size: 1.05rem;
+}
+/*----footer--*/
+#footer{
+    background-color: #876941;
+    color: #FCFAEC;
+    padding: 4em 0 0 0;
+}
+#footer h3{
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    padding-bottom: 1em;
+}
+#footer  .footertop{
+    display: flex;
+    gap: 2em;
+    padding-bottom: 5em;
+}
+#footer .footertop .col{
+    width: 600px;
+}
+#footer .footertop .col:nth-child(2){
+    padding-left: 10%;
+}
+#footer .footertop .col:nth-child(3){
+    padding-left: 10%;
+}
+#footer .footertop .col .grid {
+    display: grid;
+    grid-template-columns: repeat(2,75px);
+    grid-template-rows: repeat(2,75px);
+    grid-gap: 1em;
+}
+#footer .footertop .col .grid img{
+    height: 75px;
+    width: 100%;
+}
+.list-footer{
+    line-height: 1.8;
+    font-size: large;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+#footer .footerbottom{
+    padding: 2em 0 .5em 0;
+    display: flex;
+    justify-content: space-between;
+
+}
+.social a{
+    margin: 0 5em;
+    font-size: 1.05rem;
+}
